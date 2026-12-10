@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manufacturing, Parts and Cost &middot; 24 GHz Wearable Patch Antenna &middot; CCNY Group 4</title>
+<meta name="description" content="Senior design project, The City College of New York: a 2x2 patch antenna array at 24 GHz on Rogers RO4350B in a 3D-printed wearable enclosure.">
+<meta name="claude:search" content="Project website for a student-built 24 GHz wearable patch antenna array (CCNY senior design, Group 4). Clean product-page style with large headlines, tiles, figures and spec tables. Pages: project overview, requirements and trade studies, step-by-step HFSS validation and squint fix, final antenna dimensions and files, 3D-printed base with connector clamp and snap cover, testing at General Dynamics, manufacturing and cost, and a concept for what comes next.">
+<link rel="stylesheet" href="katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bb"><div><a href="index.html">Wearable 24 GHz Antenna</a></div></div>
+<div class="top"><header class="gn"><ul><li><a href="design.html">Requirements and Trade Studies</a></li><li><a href="architecture.html">Architecture and Simulation</a></li><li><a href="antenna.html">Antenna</a></li><li><a href="base.html">Enclosure</a></li><li><a href="testing.html">Testing</a></li><li><a href="manufacturing.html" class=on>Manufacturing</a></li><li><a href="next.html">Next Steps</a></li></ul></header>
+<div class="ln"><div class="in"><span class="t">Manufacturing, Parts and Cost</span><nav><a href="#pcb">PCB Fabrication</a><a href="#printing">Printed Parts</a><a href="#assembly">Assembly</a><a href="#parts">Parts List</a><a href="#cost">Cost</a></nav></div></div></div>
+<main>
+
+<section class="hero"><div class="in">
+<p class="eyebrow">Report section: Solution Summary: Part Selections and Total Cost</p>
+<h1>Manufacturing, Parts and Cost</h1>
+<p class="lead">PCB fabrication, printed parts, assembly procedure, parts list and prototype cost.</p>
+</div></section>
+
+<section class="band" id="pcb"><div class="in">
+<h2>PCB Fabrication</h2>
+<p class="copy">PCBWay fabricated 20 boards on RO4350B and sponsored 50% of the order. The boards were received on November 16, 2026.</p>
+<div class="tw"><table><thead><tr><th>Date</th><th>Vendor</th><th>Outcome</th></tr></thead><tbody><tr><td>May 2026</td><td>Sierra Circuits</td><td>Material out of stock</td></tr><tr><td>Oct 2026</td><td>Advanced PCB</td><td>$650 budget for 10 boards</td></tr><tr class="pick"><td>Oct 2026</td><td>PCBWay</td><td>20 boards, $320 after 50% sponsorship</td></tr></tbody></table></div>
+<div class="eqh"><figure><img src="img/board-bare.jpg" alt="Fabricated board as received" loading="lazy"><figcaption>Fabricated board as received.</figcaption></figure><figure><img src="img/board-closeup.jpg" alt="Fabricated board with the 2" loading="lazy"><figcaption>Fabricated board with the 2.92 mm connector.</figcaption></figure></div>
+</div></section>
+
+<section class="band alt" id="printing"><div class="in">
+<h2>Printed Parts</h2>
+<div class="tw"><table><thead><tr><th>Part</th><th>Material</th><th>Reason</th></tr></thead><tbody><tr><td>Base</td><td>PLA</td><td>Fast, accurate printing for iteration; non-conductive</td></tr><tr><td>Cover</td><td>ABS</td><td>Acts as the radome; low loss at 24 GHz</td></tr></tbody></table></div>
+</div></section>
+
+<section class="band" id="assembly"><div class="in">
+<h2>Assembly</h2>
+<ol class="steps">
+<li>Heat-set the four M2 brass inserts into the base.</li>
+<li>Clamp the edge-launch connector onto the board edge with its two screws, with the pin centered on the feed line.</li>
+<li>Place the board in the base and fix it with four M2 &times; 5 mm screws.</li>
+<li>Press the connector into the cradle until the C-clip engages.</li>
+<li>Snap the cover onto the base.</li>
+</ol>
+<div class="grid g2" style="margin-top:40px;align-items:center">
+<figure><img src="img/exploded.jpg" alt="Exploded view" loading="lazy"><figcaption>Exploded view.</figcaption></figure>
+<figure><video src="img/assembly-crop.mp4" poster="img/assembly-crop-poster.jpg" autoplay muted loop playsinline aria-label="Assembly sequence" style="width:100%;display:block"></video><figcaption>Assembly sequence.</figcaption></figure>
+</div>
+<h3>Finished Prototype</h3>
+<div class="grid g3"><figure><img src="img/proto-open.jpg" alt="Board and connector in the base, cover off" loading="lazy"><figcaption>Board and connector in the base, cover off.</figcaption></figure><figure><img src="img/proto-closed.jpg" alt="Cover on" loading="lazy"><figcaption>Cover on.</figcaption></figure><figure><img src="img/proto-worn.jpg" alt="Antenna on a jacket, for scale" loading="lazy"><figcaption>Antenna on a jacket, for scale.</figcaption></figure></div>
+</div></section>
+
+<section class="band alt" id="parts"><div class="in">
+<h2>Parts List</h2>
+<div class="tw"><table><thead><tr><th>Item</th><th>Part</th><th>Material / specification</th></tr></thead><tbody><tr><td>1</td><td>Enclosure base</td><td>PLA, FDM 3D printed</td></tr><tr><td>2</td><td>Cover</td><td>ABS, FDM 3D printed, snap fit</td></tr><tr><td>3</td><td>Antenna PCB</td><td>Rogers RO4350B, 0.508 mm</td></tr><tr><td>4</td><td>Edge-launch connector</td><td>SV Microwave 1521-60201, 2.92 mm female, solderless, rated to 40 GHz</td></tr><tr><td>5</td><td>Cable assembly</td><td>SV Microwave 7015-2120, 2.92 mm male&ndash;male, 500 mm</td></tr><tr><td>6</td><td>Threaded inserts</td><td>M2 brass, heat-set</td></tr><tr><td>7</td><td>Screws</td><td>M2 &times; 5 mm stainless, pan head</td></tr></tbody></table></div>
+</div></section>
+
+<section class="band" id="cost"><div class="in">
+<h2>Cost</h2>
+<div class="tw"><table><thead><tr><th>Item</th><th class=n>Qty</th><th class=n>Cost</th></tr></thead><tbody><tr><td>Antenna PCBs, RO4350B (PCBWay)</td><td class=n>20</td><td class=n>$320 (after 50% sponsorship)</td></tr><tr><td>2.92 mm edge-launch connector</td><td class=n>1</td><td class=n>$61</td></tr><tr><td>2.92 mm male&ndash;male cable, 500 mm</td><td class=n>1</td><td class=n>$179</td></tr><tr><td>M2 heat-set inserts and screws</td><td class=n>1 pack each</td><td class=n>$18</td></tr><tr><td>ABS and PLA filament</td><td class=n>&ndash;</td><td class=n>&ndash;</td></tr><tr class="total"><td>Total</td><td class=n></td><td class=n>$578</td></tr></tbody></table></div>
+<p class="small">Budget: $1,000 (R-06).</p>
+</div></section>
+
+<div class="in"><div class="pn"><a href="testing.html">&lsaquo; Testing</a><a href="next.html">Next Steps &rsaquo;</a></div></div>
+</main>
+<footer><div class="in">
+<div class="cols"><div><h5><a href="index.html">Overview</a></h5><ul><li><a href="index.html#highlights">Summary and Highlights</a></li><li><a href="index.html#contents">Take a Closer Look</a></li><li><a href="index.html#files">Project Files</a></li></ul><h5><a href="design.html">Requirements and Trade Studies</a></h5><ul><li><a href="design.html#requirements">Design Requirements</a></li><li><a href="design.html#trade-studies">Trade Studies</a></li><li><a href="design.html#substrate-change">Substrate Change</a></li></ul></div><div><h5><a href="architecture.html">Architecture and Simulation</a></h5><ul><li><a href="architecture.html#hand-calculations">Hand Calculations</a></li><li><a href="architecture.html#validation">Staged Validation</a></li><li><a href="architecture.html#squint">Beam Squint Correction</a></li><li><a href="architecture.html#final-simulation">Final Design Simulation</a></li></ul><h5><a href="antenna.html">Antenna</a></h5><ul><li><a href="antenna.html#architecture">Layout</a></li><li><a href="antenna.html#dimensions">Dimensions</a></li><li><a href="antenna.html#drawings">Drawings</a></li><li><a href="antenna.html#files">Files</a></li></ul></div><div><h5><a href="base.html">Enclosure</a></h5><ul><li><a href="base.html#assembly">Assembly</a></li><li><a href="base.html#details">Base</a></li><li><a href="base.html#clamp">Connector Clamp</a></li><li><a href="base.html#cover">Cover</a></li><li><a href="base.html#drawings">Drawings</a></li><li><a href="base.html#gdt">GD&amp;T</a></li><li><a href="base.html#files">Files</a></li></ul><h5><a href="testing.html">Testing</a></h5><ul><li><a href="testing.html#plan">Test Plan</a></li><li><a href="testing.html#setup">Test Setup</a></li><li><a href="testing.html#results">Results</a></li><li><a href="testing.html#gain">Realized Gain</a></li><li><a href="testing.html#band">Band Response</a></li><li><a href="testing.html#comparison">Comparison</a></li><li><a href="testing.html#open">Still Open</a></li></ul></div><div><h5><a href="manufacturing.html">Manufacturing</a></h5><ul><li><a href="manufacturing.html#pcb">PCB Fabrication</a></li><li><a href="manufacturing.html#printing">Printed Parts</a></li><li><a href="manufacturing.html#assembly">Assembly</a></li><li><a href="manufacturing.html#parts">Parts List</a></li><li><a href="manufacturing.html#cost">Cost</a></li></ul><h5><a href="next.html">Next Steps</a></h5><ul><li><a href="next.html#radome">Radome</a></li><li><a href="next.html#body">On-Body Performance</a></li><li><a href="next.html#radio">Full Radio System</a></li><li><a href="next.html#packaging">Packaging</a></li></ul></div></div>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enclosure Design &middot; 24 GHz Wearable Patch Antenna &middot; CCNY Group 4</title>
+<meta name="description" content="Senior design project, The City College of New York: a 2x2 patch antenna array at 24 GHz on Rogers RO4350B in a 3D-printed wearable enclosure.">
+<meta name="claude:search" content="Project website for a student-built 24 GHz wearable patch antenna array (CCNY senior design, Group 4). Clean product-page style with large headlines, tiles, figures and spec tables. Pages: project overview, requirements and trade studies, step-by-step HFSS validation and squint fix, final antenna dimensions and files, 3D-printed base with connector clamp and snap cover, testing at General Dynamics, manufacturing and cost, and a concept for what comes next.">
+<link rel="stylesheet" href="katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bb"><div><a href="index.html">Wearable 24 GHz Antenna</a></div></div>
+<div class="top"><header class="gn"><ul><li><a href="design.html">Requirements and Trade Studies</a></li><li><a href="architecture.html">Architecture and Simulation</a></li><li><a href="antenna.html">Antenna</a></li><li><a href="base.html" class=on>Enclosure</a></li><li><a href="testing.html">Testing</a></li><li><a href="manufacturing.html">Manufacturing</a></li><li><a href="next.html">Next Steps</a></li></ul></header>
+<div class="ln"><div class="in"><span class="t">Enclosure Design</span><nav><a href="#assembly">Assembly</a><a href="#details">Base</a><a href="#clamp">Connector Clamp</a><a href="#cover">Cover</a><a href="#drawings">Drawings</a><a href="#gdt">GD&amp;T</a><a href="#files">Files</a></nav></div></div></div>
+<main>
+
+<section class="hero"><div class="in">
+<p class="eyebrow">Report section: Solution Summary: Enclosure</p>
+<h1>Enclosure Design</h1>
+<p class="lead">The 3D-printed base, connector clamp and cover, with drawings and tolerancing.</p>
+</div></section>
+<section class="band" id="assembly" style="padding-top:8px"><div class="in">
+<video class="anim" src="img/assembly.mp4" poster="img/assembly-poster.jpg" autoplay muted loop playsinline aria-label="Assembly sequence: inserts into the base, antenna and connector, screws, cover"></video>
+<p class="small" style="margin-top:12px">Assembly sequence: heat-set inserts, antenna and connector, screws, cover.</p>
+</div></section>
+
+<section class="band alt" id="details"><div class="in">
+<h2>Base</h2>
+<p class="copy">The base is printed in PLA. The board sits in a pocket and is fixed with four M2 screws into brass heat-set inserts. The first base had 0.88 mm walls; heat-setting the inserts softens the surrounding PLA and walls that thin could warp, so they were increased to 2.08 mm.</p>
+<div class="grid g2">
+<figure><img src="img/base-holes.jpg" alt="Base without inserts: board pocket, insert holes and connector cradle" loading="lazy"><figcaption>Base without inserts: board pocket, insert holes and connector cradle.</figcaption></figure>
+<div><div class="tw"><table><thead><tr><th>Parameter</th><th>Value</th></tr></thead><tbody><tr><td>Process</td><td>FDM 3D printing</td></tr><tr><td>Material</td><td>PLA</td></tr><tr><td>Internal cavity</td><td>26.35 &times; 25.35 mm</td></tr><tr><td>Wall height</td><td>5.50 mm</td></tr><tr><td>Wall thickness</td><td>2.08 mm (first version 0.88 mm)</td></tr><tr><td>Insert holes</td><td>&oslash;3.41 mm with &oslash;4.44 lead-in, 4.5 mm deep</td></tr><tr><td>Inserts</td><td>M2 brass, heat-set</td></tr><tr><td>Screws</td><td>M2 &times; 5 mm stainless, pan head</td></tr></tbody></table></div></div>
+</div>
+</div></section>
+
+<section class="band" id="clamp"><div class="in">
+<h2>Connector Clamp</h2>
+<p class="copy">The connector sits in a cradle in the base. A C-clip snaps around the connector neck, and ribs in front of and behind the connector body prevent axial movement. Cable loads are carried by the base rather than the board (R-05).</p>
+<figure><img src="img/clamp-closeup.jpg" alt="Connector in the cradle, cover removed" loading="lazy"><figcaption>Connector in the cradle, cover removed.</figcaption></figure>
+<div class="grid g2">
+<figure class="frame"><img src="img/cclip-section.jpg" alt="Section across the C-clip" loading="lazy"><figcaption>Section across the C-clip.</figcaption></figure>
+<figure class="frame"><img src="img/clamp-section.jpg" alt="Section along the connector axis" loading="lazy"><figcaption>Section along the connector axis.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band alt" id="cover"><div class="in">
+<h2>Cover</h2>
+<p class="copy">The cover sits over the patches and acts as a radome, so it must be transparent at 24 GHz. It is printed in ABS, a low-loss plastic, with a 0.88 mm wall. It attaches with four snap-fit tabs: a notch in each tab engages a bump on the base wall.</p>
+<div class="grid g2">
+<figure><img src="img/snap-lifted.jpg" alt="Snap-fit tab with the cover partially lifted" loading="lazy"><figcaption>Snap-fit tab with the cover partially lifted.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band" id="drawings"><div class="in">
+<h2>Drawings</h2>
+<div class="grid g2">
+<figure><img src="img/assembled.jpg" alt="Assembled view" loading="lazy"><figcaption>Assembled view.</figcaption></figure>
+<figure><img src="img/exploded.jpg" alt="Exploded view: cover, screws, antenna and connector, heat-set inserts, base" loading="lazy"><figcaption>Exploded view: cover, screws, antenna and connector, heat-set inserts, base.</figcaption></figure>
+</div>
+<div class="grid g2" style="margin-top:56px">
+<figure class="frame"><a href="img/base-drawing-clean.png" target="_blank" rel="noopener"><img src="img/base-drawing-clean.png" alt="Dimensioned drawing of the enclosure base" loading="lazy"></a><figcaption>Enclosure base, sheet 1 of 2. Select to enlarge.</figcaption></figure>
+<figure class="frame"><a href="img/lid-drawing-clean.png" target="_blank" rel="noopener"><img src="img/lid-drawing-clean.png" alt="Dimensioned drawing of the enclosure lid" loading="lazy"></a><figcaption>Enclosure lid, sheet 2 of 2. Select to enlarge.</figcaption></figure>
+</div>
+<p class="small" style="margin-top:20px">Tolerancing for both parts is in <a href="#gdt">GD&amp;T</a>.</p>
+</div></section>
+
+<section class="band alt" id="gdt"><div class="in">
+<h2>GD&amp;T</h2>
+<h3 id="gdt-base">Base</h3>
+<div class="grid g2">
+<figure class="frame"><a href="img/base-drawing.png" target="_blank" rel="noopener"><img src="img/base-drawing.png" alt="Base drawing with GD&amp;T callouts" loading="lazy"></a><figcaption>Enclosure base, sheet 1 of 2. Select to enlarge.</figcaption></figure>
+<div><div class="tw"><table><thead><tr><th>Control</th><th>Callout</th><th>Purpose</th></tr></thead><tbody><tr><td>Datums</td><td>A, B, C</td><td>A: inner PCB floor. B: coaxial connector cutout. C: back inner wall.</td></tr><tr><td>Flatness</td><td>&#x23E5; 0.15</td><td>Keeps the inner floor (A) flat so the circuit board sits level.</td></tr><tr><td>True position</td><td>&#x2316; &oslash;0.25 | A | B | C</td><td>Locates the four corner screw holes (4&times; &oslash;3.41) relative to the board.</td></tr><tr><td>Concentricity</td><td>&#x25CE; &oslash;0.25 | B | C</td><td>Centers the connector C-clip (R5 / R3.3) on the board&rsquo;s feed line.</td></tr></tbody></table></div></div>
+</div>
+<h3 id="gdt-lid">Lid</h3>
+<div class="grid g2">
+<figure class="frame"><a href="img/lid-drawing.png" target="_blank" rel="noopener"><img src="img/lid-drawing.png" alt="Lid drawing with GD&amp;T callouts" loading="lazy"></a><figcaption>Enclosure lid, sheet 2 of 2. Select to enlarge.</figcaption></figure>
+<div><div class="tw"><table><thead><tr><th>Control</th><th>Callout</th><th>Purpose</th></tr></thead><tbody><tr><td>Datums</td><td>D, E, F</td><td>D: top outer flat face. E: side clip wall. F: front wall.</td></tr><tr><td>Flatness</td><td>&#x23E5; 0.15</td><td>Keeps the top outer surface (D) flat on the 3D printer bed.</td></tr><tr><td>Parallelism</td><td>&#x2225; 0.20 | D</td><td>Keeps the 0.88 mm roof and the bottom rim parallel to the top face (D).</td></tr><tr><td>True position</td><td>&#x2316; &oslash;0.30 | D | F</td><td>Locates the four side clips.</td></tr><tr><td>True position</td><td>&#x2316; &oslash;0.25 | D | E</td><td>Locates the front connector arch (R4 / R5.76).</td></tr></tbody></table></div></div>
+</div>
+</div></section>
+
+<section class="band" id="files"><div class="in">
+<h2>Files</h2>
+<div class="dl">
+<a href="files/enclosure-assembly-step.zip" download><strong>Enclosure and antenna assembly, 3D model (STEP)</strong><span>Base, cover, antenna, connector, fasteners &middot; 1.3 MB zip</span></a>
+<a href="img/base-drawing-clean.png" target="_blank" rel="noopener"><strong>Base drawing</strong><span>PNG &middot; sheet 1 of 2</span></a>
+<a href="img/lid-drawing-clean.png" target="_blank" rel="noopener"><strong>Lid drawing</strong><span>PNG &middot; sheet 2 of 2</span></a>
+<a href="img/base-drawing.png" target="_blank" rel="noopener"><strong>Base GD&amp;T drawing</strong><span>PNG</span></a>
+<a href="img/lid-drawing.png" target="_blank" rel="noopener"><strong>Lid GD&amp;T drawing</strong><span>PNG</span></a>
+</div>
+<p class="small" style="margin-top:16px">Files for the full project: <a href="index.html#files">Project Files</a>.</p>
+</div></section>
+
+<div class="in"><div class="pn"><a href="antenna.html">&lsaquo; Antenna</a><a href="testing.html">Testing &rsaquo;</a></div></div>
+</main>
+<footer><div class="in">
+<div class="cols"><div><h5><a href="index.html">Overview</a></h5><ul><li><a href="index.html#highlights">Summary and Highlights</a></li><li><a href="index.html#contents">Take a Closer Look</a></li><li><a href="index.html#files">Project Files</a></li></ul><h5><a href="design.html">Requirements and Trade Studies</a></h5><ul><li><a href="design.html#requirements">Design Requirements</a></li><li><a href="design.html#trade-studies">Trade Studies</a></li><li><a href="design.html#substrate-change">Substrate Change</a></li></ul></div><div><h5><a href="architecture.html">Architecture and Simulation</a></h5><ul><li><a href="architecture.html#hand-calculations">Hand Calculations</a></li><li><a href="architecture.html#validation">Staged Validation</a></li><li><a href="architecture.html#squint">Beam Squint Correction</a></li><li><a href="architecture.html#final-simulation">Final Design Simulation</a></li></ul><h5><a href="antenna.html">Antenna</a></h5><ul><li><a href="antenna.html#architecture">Layout</a></li><li><a href="antenna.html#dimensions">Dimensions</a></li><li><a href="antenna.html#drawings">Drawings</a></li><li><a href="antenna.html#files">Files</a></li></ul></div><div><h5><a href="base.html">Enclosure</a></h5><ul><li><a href="base.html#assembly">Assembly</a></li><li><a href="base.html#details">Base</a></li><li><a href="base.html#clamp">Connector Clamp</a></li><li><a href="base.html#cover">Cover</a></li><li><a href="base.html#drawings">Drawings</a></li><li><a href="base.html#gdt">GD&amp;T</a></li><li><a href="base.html#files">Files</a></li></ul><h5><a href="testing.html">Testing</a></h5><ul><li><a href="testing.html#plan">Test Plan</a></li><li><a href="testing.html#setup">Test Setup</a></li><li><a href="testing.html#results">Results</a></li><li><a href="testing.html#gain">Realized Gain</a></li><li><a href="testing.html#band">Band Response</a></li><li><a href="testing.html#comparison">Comparison</a></li><li><a href="testing.html#open">Still Open</a></li></ul></div><div><h5><a href="manufacturing.html">Manufacturing</a></h5><ul><li><a href="manufacturing.html#pcb">PCB Fabrication</a></li><li><a href="manufacturing.html#printing">Printed Parts</a></li><li><a href="manufacturing.html#assembly">Assembly</a></li><li><a href="manufacturing.html#parts">Parts List</a></li><li><a href="manufacturing.html#cost">Cost</a></li></ul><h5><a href="next.html">Next Steps</a></h5><ul><li><a href="next.html#radome">Radome</a></li><li><a href="next.html#body">On-Body Performance</a></li><li><a href="next.html#radio">Full Radio System</a></li><li><a href="next.html#packaging">Packaging</a></li></ul></div></div>
+</div></footer>
+</body>
+</html>

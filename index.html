@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Overview &middot; 24 GHz Wearable Patch Antenna &middot; CCNY Group 4</title>
+<meta name="description" content="Senior design project, The City College of New York: a 2x2 patch antenna array at 24 GHz on Rogers RO4350B in a 3D-printed wearable enclosure.">
+<meta name="claude:search" content="Project website for a student-built 24 GHz wearable patch antenna array (CCNY senior design, Group 4). Clean product-page style with large headlines, tiles, figures and spec tables. Pages: project overview, requirements and trade studies, step-by-step HFSS validation and squint fix, final antenna dimensions and files, 3D-printed base with connector clamp and snap cover, testing at General Dynamics, manufacturing and cost, and a concept for what comes next.">
+<link rel="stylesheet" href="katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bb"><div><a href="index.html">Wearable 24 GHz Antenna</a></div></div>
+<div class="top"><header class="gn"><ul><li><a href="design.html">Requirements and Trade Studies</a></li><li><a href="architecture.html">Architecture and Simulation</a></li><li><a href="antenna.html">Antenna</a></li><li><a href="base.html">Enclosure</a></li><li><a href="testing.html">Testing</a></li><li><a href="manufacturing.html">Manufacturing</a></li><li><a href="next.html">Next Steps</a></li></ul></header>
+</div>
+<main>
+
+<section class="home-hero"><div class="in">
+<h1>24 GHz Wearable Patch Antenna</h1>
+<p class="lead">Group 4: Menachem Grossbaum, Kenneth Vazquez, Diandre Smith, John Santana, Xavier Brown, Babacar Sarr</p>
+</div>
+<img src="img/hero.jpg" alt="Assembled antenna unit with the cover closed and the 2.92 mm cable attached">
+</section>
+
+<section class="hl" id="highlights">
+<div class="wide"><h2>Summary and Highlights</h2></div>
+<div class="track" id="track">
+<div class="card"><p>2&times;2 patch array on 0.508 mm Rogers RO4350B, fed through a solderless 2.92 mm edge-launch connector.</p><div class="media"><img src="img/antenna-hero.jpg" alt="Antenna board with connector"></div></div>
+<div class="card"><p>Simulated in HFSS.</p><div class="media stats"><div><b>&minus;26 dB</b><span>Return loss at 24 GHz</span></div><div><b>800 MHz</b><span>&minus;10 dB bandwidth</span></div><div><b>11.54 dBi</b><span>Peak realized gain</span></div></div></div>
+<div class="card"><p>Tested at General Dynamics.</p><div class="media stats"><div><b>24.000 GHz</b><span>Signal received</span></div><div><b>8&ndash;10 dBi</b><span>Estimated realized gain</span></div><div><b>1 GHz</b><span>Band response</span></div></div></div>
+<div class="card"><p>PLA base with heat-set inserts and a connector clamp, and a snap-fit ABS cover that acts as a radome.</p><div class="media"><video src="img/assembly.mp4" poster="img/assembly-poster.jpg" autoplay muted loop playsinline aria-label="Assembly sequence"></video></div></div>
+<div class="card"><p>Total prototype cost of $578 against a $1,000 budget.</p><div class="media"><img class="photo" src="img/product-cut.png" alt="Final prototype: antenna in the base with the connector and cable"></div></div>
+</div>
+<div class="dots" id="dots"></div>
+</section>
+
+<section class="closer" id="contents"><div class="wide">
+<h2>Take a closer look.</h2>
+<div class="panel nostage">
+<ul class="picks" id="picks">
+<li><a href="design.html" data-img="0"><span class="lbl"><span class="num">1</span>Requirements and Trade Studies</span><svg class="go" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 14h10M15 10l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+<li><a href="architecture.html" data-img="1"><span class="lbl"><span class="num">2</span>Architecture and Simulation</span><svg class="go" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 14h10M15 10l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+<li><a href="antenna.html" data-img="2"><span class="lbl"><span class="num">3</span>Antenna Design</span><svg class="go" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 14h10M15 10l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+<li><a href="base.html" data-img="3"><span class="lbl"><span class="num">4</span>Enclosure Design</span><svg class="go" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 14h10M15 10l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+<li><a href="testing.html" data-img="4"><span class="lbl"><span class="num">5</span>Testing</span><svg class="go" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 14h10M15 10l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+<li><a href="manufacturing.html" data-img="5"><span class="lbl"><span class="num">6</span>Manufacturing, Parts and Cost</span><svg class="go" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 14h10M15 10l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+<li><a href="next.html" data-img="6"><span class="lbl"><span class="num">7</span>Next Steps</span><svg class="go" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 14h10M15 10l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+</ul>
+
+</div>
+</div></section>
+
+<section class="band alt" id="files"><div class="wide">
+<h2>Project Files</h2>
+<div class="dl">
+<a href="files/enclosure-assembly-step.zip" download><strong>Full assembly, 3D model (STEP)</strong><span>Base, cover, antenna, connector, fasteners &middot; 1.3 MB zip</span></a>
+<a href="files/antenna.step" download><strong>Antenna board, 3D model (STEP)</strong><span>140 KB</span></a>
+<a href="img/base-drawing-clean.png" target="_blank" rel="noopener"><strong>Enclosure base drawing</strong><span>Sheet 1 of 2</span></a>
+<a href="img/lid-drawing-clean.png" target="_blank" rel="noopener"><strong>Enclosure lid drawing</strong><span>Sheet 2 of 2</span></a>
+<a href="files/antenna-gerbers.zip" download><strong>Antenna Gerber and drill files</strong><span>2 KB zip</span></a>
+<a href="files/antenna-kicad.zip" download><strong>Antenna KiCad project</strong><span>2 KB zip</span></a>
+<a href="files/antenna-hfss.zip" download><strong>HFSS project</strong><span>RO4350B_2x2_Final.aedt &middot; 72 KB zip</span></a>
+<div><strong>Final report (PDF)</strong><span class="warn">To add</span></div>
+</div>
+</div></section>
+
+<script>
+(function(){
+  var track=document.getElementById('track'),dots=document.getElementById('dots');
+  var cards=[].slice.call(track.children);
+  cards.forEach(function(c,i){var b=document.createElement('button');b.setAttribute('aria-label','Highlight '+(i+1));
+    b.onclick=function(){track.scrollTo({left:c.offsetLeft-cards[0].offsetLeft,behavior:'smooth'});};dots.appendChild(b);});
+  function upd(){var x=track.scrollLeft,best=0,d=1e9;cards.forEach(function(c,i){var dd=Math.abs(c.offsetLeft-cards[0].offsetLeft-x);if(dd<d){d=dd;best=i;}});
+    [].forEach.call(dots.children,function(b,i){b.className=i===best?'on':'';});}
+  track.addEventListener('scroll',function(){window.requestAnimationFrame(upd);});upd();
+})();
+</script>
+
+
+</main>
+<footer><div class="in">
+<div class="cols"><div><h5><a href="index.html">Overview</a></h5><ul><li><a href="index.html#highlights">Summary and Highlights</a></li><li><a href="index.html#contents">Take a Closer Look</a></li><li><a href="index.html#files">Project Files</a></li></ul><h5><a href="design.html">Requirements and Trade Studies</a></h5><ul><li><a href="design.html#requirements">Design Requirements</a></li><li><a href="design.html#trade-studies">Trade Studies</a></li><li><a href="design.html#substrate-change">Substrate Change</a></li></ul></div><div><h5><a href="architecture.html">Architecture and Simulation</a></h5><ul><li><a href="architecture.html#hand-calculations">Hand Calculations</a></li><li><a href="architecture.html#validation">Staged Validation</a></li><li><a href="architecture.html#squint">Beam Squint Correction</a></li><li><a href="architecture.html#final-simulation">Final Design Simulation</a></li></ul><h5><a href="antenna.html">Antenna</a></h5><ul><li><a href="antenna.html#architecture">Layout</a></li><li><a href="antenna.html#dimensions">Dimensions</a></li><li><a href="antenna.html#drawings">Drawings</a></li><li><a href="antenna.html#files">Files</a></li></ul></div><div><h5><a href="base.html">Enclosure</a></h5><ul><li><a href="base.html#assembly">Assembly</a></li><li><a href="base.html#details">Base</a></li><li><a href="base.html#clamp">Connector Clamp</a></li><li><a href="base.html#cover">Cover</a></li><li><a href="base.html#drawings">Drawings</a></li><li><a href="base.html#gdt">GD&amp;T</a></li><li><a href="base.html#files">Files</a></li></ul><h5><a href="testing.html">Testing</a></h5><ul><li><a href="testing.html#plan">Test Plan</a></li><li><a href="testing.html#setup">Test Setup</a></li><li><a href="testing.html#results">Results</a></li><li><a href="testing.html#gain">Realized Gain</a></li><li><a href="testing.html#band">Band Response</a></li><li><a href="testing.html#comparison">Comparison</a></li><li><a href="testing.html#open">Still Open</a></li></ul></div><div><h5><a href="manufacturing.html">Manufacturing</a></h5><ul><li><a href="manufacturing.html#pcb">PCB Fabrication</a></li><li><a href="manufacturing.html#printing">Printed Parts</a></li><li><a href="manufacturing.html#assembly">Assembly</a></li><li><a href="manufacturing.html#parts">Parts List</a></li><li><a href="manufacturing.html#cost">Cost</a></li></ul><h5><a href="next.html">Next Steps</a></h5><ul><li><a href="next.html#radome">Radome</a></li><li><a href="next.html#body">On-Body Performance</a></li><li><a href="next.html#radio">Full Radio System</a></li><li><a href="next.html#packaging">Packaging</a></li></ul></div></div>
+</div></footer>
+</body>
+</html>

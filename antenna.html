@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Antenna Design &middot; 24 GHz Wearable Patch Antenna &middot; CCNY Group 4</title>
+<meta name="description" content="Senior design project, The City College of New York: a 2x2 patch antenna array at 24 GHz on Rogers RO4350B in a 3D-printed wearable enclosure.">
+<meta name="claude:search" content="Project website for a student-built 24 GHz wearable patch antenna array (CCNY senior design, Group 4). Clean product-page style with large headlines, tiles, figures and spec tables. Pages: project overview, requirements and trade studies, step-by-step HFSS validation and squint fix, final antenna dimensions and files, 3D-printed base with connector clamp and snap cover, testing at General Dynamics, manufacturing and cost, and a concept for what comes next.">
+<link rel="stylesheet" href="katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bb"><div><a href="index.html">Wearable 24 GHz Antenna</a></div></div>
+<div class="top"><header class="gn"><ul><li><a href="design.html">Requirements and Trade Studies</a></li><li><a href="architecture.html">Architecture and Simulation</a></li><li><a href="antenna.html" class=on>Antenna</a></li><li><a href="base.html">Enclosure</a></li><li><a href="testing.html">Testing</a></li><li><a href="manufacturing.html">Manufacturing</a></li><li><a href="next.html">Next Steps</a></li></ul></header>
+<div class="ln"><div class="in"><span class="t">Antenna Design</span><nav><a href="#architecture">Layout</a><a href="#dimensions">Dimensions</a><a href="#drawings">Drawings</a><a href="#files">Files</a></nav></div></div></div>
+<main>
+
+<section class="hero"><div class="in">
+<p class="eyebrow">Report section: Solution Summary: Antenna PCB</p>
+<h1>Antenna Design</h1>
+<p class="lead">Layout, dimensions, drawings and design files for the final antenna board.</p>
+</div></section>
+
+<section class="band" id="architecture"><div class="in">
+<h2>Layout</h2>
+<p class="copy">The antenna is a 2&times;2 array of rectangular patches on RO4350B with a solid ground plane on the back. The signal enters through the edge-launch connector onto a 50 &Omega; microstrip line, which splits at a T-junction into one branch per column. Each branch feeds the lower patch of its column, and a series line from the top of that patch feeds the upper patch. The columns are fed equally and in phase, so the main beam points broadside. The layout was designed and simulated in HFSS and exported to KiCad for fabrication.</p>
+<div class="grid g2">
+<figure class="frame"><img src="img/final-layout.png" alt="Final layout" loading="lazy"><figcaption>Final layout.</figcaption></figure>
+<figure><img src="img/board-closeup.jpg" alt="Fabricated board with the 2" loading="lazy"><figcaption>Fabricated board with the 2.92 mm connector.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band alt" id="dimensions"><div class="in">
+<h2>Dimensions</h2>
+<div class="tw"><table><thead><tr><th>Parameter</th><th>Value</th></tr></thead><tbody><tr><td>Substrate</td><td>Rogers RO4350B, &epsilon;<sub>r</sub> = 3.48, tan&delta; = 0.0037</td></tr><tr><td>Thickness</td><td>0.508 mm (20 mil)</td></tr><tr><td>Board size</td><td>25.9 &times; 24.76 mm</td></tr><tr><td>Patch size</td><td>4.10 &times; 3.09 mm (width &times; resonant length)</td></tr><tr><td>Column spacing</td><td>10 mm center to center (0.8 &lambda;<sub>0</sub>)</td></tr><tr><td>Patch spacing in a column</td><td>6.17 mm center to center</td></tr><tr><td>50 &Omega; feed line</td><td>1.12 mm wide</td></tr><tr><td>Branch and series lines</td><td>0.28 mm wide; series line 3.08 mm long</td></tr><tr><td>Connector launch section</td><td>3.85 mm</td></tr><tr><td>Mounting</td><td>4 &times; &oslash;2.2 mm holes for M2 screws; 2 connector screw holes</td></tr></tbody></table></div>
+</div></section>
+
+<section class="band" id="drawings"><div class="in">
+<h2>Drawings</h2>
+<figure class="frame"><a href="img/antenna-drawing.png" target="_blank" rel="noopener"><img src="img/antenna-drawing-preview.png" alt="Fabrication drawing of the 2&times;2 series-fed patch array" loading="lazy"></a><figcaption>Fabrication drawing, RO4350B, 0.508 mm, 2-layer. View A: board, top side. View B: antenna copper. Select to open at full size.</figcaption></figure>
+</div></section>
+
+<section class="band alt" id="files"><div class="in">
+<h2>Files</h2>
+<div class="dl">
+<a href="files/antenna.step" download><strong>Antenna board, 3D model (STEP)</strong><span>140 KB</span></a>
+<a href="files/antenna-gerbers.zip" download><strong>Gerber and drill files</strong><span>Top and bottom copper, board outline, drill &middot; 2 KB zip</span></a>
+<a href="files/antenna-kicad.zip" download><strong>KiCad project</strong><span>2 KB zip</span></a>
+<a href="files/antenna-hfss.zip" download><strong>HFSS project</strong><span>RO4350B_2x2_Final.aedt &middot; 72 KB zip</span></a>
+<a href="img/antenna-drawing.png" target="_blank" rel="noopener"><strong>Fabrication drawing</strong><span>PNG &middot; 290 KB</span></a>
+</div>
+<p class="small" style="margin-top:16px">Files for the full assembly: <a href="index.html#files">Project Files</a>.</p>
+</div></section>
+
+<div class="in"><div class="pn"><a href="architecture.html">&lsaquo; Architecture and Simulation</a><a href="base.html">Enclosure &rsaquo;</a></div></div>
+</main>
+<footer><div class="in">
+<div class="cols"><div><h5><a href="index.html">Overview</a></h5><ul><li><a href="index.html#highlights">Summary and Highlights</a></li><li><a href="index.html#contents">Take a Closer Look</a></li><li><a href="index.html#files">Project Files</a></li></ul><h5><a href="design.html">Requirements and Trade Studies</a></h5><ul><li><a href="design.html#requirements">Design Requirements</a></li><li><a href="design.html#trade-studies">Trade Studies</a></li><li><a href="design.html#substrate-change">Substrate Change</a></li></ul></div><div><h5><a href="architecture.html">Architecture and Simulation</a></h5><ul><li><a href="architecture.html#hand-calculations">Hand Calculations</a></li><li><a href="architecture.html#validation">Staged Validation</a></li><li><a href="architecture.html#squint">Beam Squint Correction</a></li><li><a href="architecture.html#final-simulation">Final Design Simulation</a></li></ul><h5><a href="antenna.html">Antenna</a></h5><ul><li><a href="antenna.html#architecture">Layout</a></li><li><a href="antenna.html#dimensions">Dimensions</a></li><li><a href="antenna.html#drawings">Drawings</a></li><li><a href="antenna.html#files">Files</a></li></ul></div><div><h5><a href="base.html">Enclosure</a></h5><ul><li><a href="base.html#assembly">Assembly</a></li><li><a href="base.html#details">Base</a></li><li><a href="base.html#clamp">Connector Clamp</a></li><li><a href="base.html#cover">Cover</a></li><li><a href="base.html#drawings">Drawings</a></li><li><a href="base.html#gdt">GD&amp;T</a></li><li><a href="base.html#files">Files</a></li></ul><h5><a href="testing.html">Testing</a></h5><ul><li><a href="testing.html#plan">Test Plan</a></li><li><a href="testing.html#setup">Test Setup</a></li><li><a href="testing.html#results">Results</a></li><li><a href="testing.html#gain">Realized Gain</a></li><li><a href="testing.html#band">Band Response</a></li><li><a href="testing.html#comparison">Comparison</a></li><li><a href="testing.html#open">Still Open</a></li></ul></div><div><h5><a href="manufacturing.html">Manufacturing</a></h5><ul><li><a href="manufacturing.html#pcb">PCB Fabrication</a></li><li><a href="manufacturing.html#printing">Printed Parts</a></li><li><a href="manufacturing.html#assembly">Assembly</a></li><li><a href="manufacturing.html#parts">Parts List</a></li><li><a href="manufacturing.html#cost">Cost</a></li></ul><h5><a href="next.html">Next Steps</a></h5><ul><li><a href="next.html#radome">Radome</a></li><li><a href="next.html#body">On-Body Performance</a></li><li><a href="next.html#radio">Full Radio System</a></li><li><a href="next.html#packaging">Packaging</a></li></ul></div></div>
+</div></footer>
+</body>
+</html>
