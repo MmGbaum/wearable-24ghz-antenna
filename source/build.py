@@ -223,6 +223,7 @@ def todo(what):
 
 MET = '<span class="ok">Met</span>'
 OPEN = '<span class="warn">Not tested</span>'
+POSSIBLE = '<span class="warn">Possibly met</span>'
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "style.css"), "w") as f:

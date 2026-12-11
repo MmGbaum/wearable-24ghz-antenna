@@ -223,12 +223,13 @@ BODIES["architecture"] = lambda fig, table, todo, MET, OPEN: f"""
     ("pick", ["W &times; L, tuned in HFSS", "4.94 &times; 3.91 mm", "4.10 &times; 3.09 mm"]),
 ], num=(1, 2))}
 <h3>Simulation Stages</h3>
-<p class="copy">Gain increased as elements were added (8.3 dBi for one patch, 10.2&ndash;10.4 dBi for two, 11.5 dBi for the final four), which confirmed that the feed combined the patches in phase.</p>
+<p class="copy">Gain increased as elements were added (8.3 dBi for one patch, 10.2&ndash;10.4 dBi for two, 11.4&ndash;11.5 dBi for four), which confirmed that the feed combined the patches in phase.</p>
 {table(["Stage", "Substrate", "S11 at 24 GHz", "Peak realized gain", "Date"], [
     ["Single patch", "RT/5880, 20 mil", "&minus;24 dB", "8.3 dBi", "Mar 2026"],
     ["1&times;4 series array (early layout)", "RT/5880", "&minus;20 dB", "14 dBi", "Mar 2026"],
     ["1&times;2 series array", "RT/5880, 10 mil", "&minus;29 dB", "10.23 dBi", "May 2026"],
     ["2&times;1 corporate array", "RT/5880, 10 mil", "&minus;24 dB", "10.43 dBi", "May 2026"],
+    ["2&times;2 center-fed series, spring", "RT/5880, 10 mil", "&minus;20 dB", "11.43 dBi", "May 2026"],
     ("pick", ["2&times;2 center-fed series, final", "RO4350B, 20 mil", "&minus;26 dB", "11.54 dBi", "Fall 2026"]),
 ], num=(2, 3))}
 
@@ -245,7 +246,7 @@ BODIES["architecture"] = lambda fig, table, todo, MET, OPEN: f"""
 {fig("spring-1x2.jpg", "1&times;2 series array.", "frame center")}
 
 <h3 id="two-by-two">2&times;2 Array on RT/5880</h3>
-<p class="copy">Two series columns fed from a central T-junction. This was the spring semester design.</p>
+<p class="copy">Two series columns fed from a central T-junction. This was the spring semester design: &minus;20 dB at 24 GHz and 11.43 dBi peak realized gain, with the main beam tilted off broadside.</p>
 {fig("spring-2x2.png", "2&times;2 layout, spring.", "frame center")}
 {fig("spring-s11.jpg", "2&times;2 S11, spring.", "plot wide")}
 {fig("spring-3d.jpg", "2&times;2 gain pattern, spring. The main beam is tilted.", "plot wide")}
@@ -298,7 +299,7 @@ BODIES["antenna"] = lambda fig, table, todo, MET, OPEN: f"""
     ["Column spacing", "10 mm center to center (0.8 &lambda;<sub>0</sub>)"],
     ["Patch spacing in a column", "6.17 mm center to center"],
     ["50 &Omega; feed line", "1.12 mm wide"],
-    ["Branch and series lines", "0.28 mm wide; series line 3.08 mm long"],
+    ["Between-series connector", "3.08 &times; 0.28 mm"],
     ["Connector launch section", "3.85 mm"],
     ["Mounting", "4 &times; &oslash;2.2 mm holes for M2 screws; 2 connector screw holes"],
 ])}
@@ -446,7 +447,9 @@ BODIES["testing"] = lambda fig, table, todo, MET, OPEN: f"""
     ["R-05 Strain relief", "Reduced load on the PCB", "Built-in clamp", "No slip of the cable in the clamp", MET],
     ["R-06 Budget", "&le; $1,000", "&ndash;", "$578", MET],
     ["R-07 Bandwidth (&minus;10 dB)", "&ge; 500 MHz", "800 MHz", "Falls off around 1 GHz", MET],
+    ["R-08 Simulated gain", "11&ndash;12 dBi", "11.54 dBi", "&ndash;", MET],
     ["R-09 With cover / on body", "&lt; 3 dB degradation", "&ndash;", "&ndash;", OPEN],
+    ["R-10 Real-world gain", "&ge; 10 dBi", "11.54 dBi", "&asymp; 8&ndash;10 dBi (estimated)", '<span class="warn">Possibly met</span>'],
 ])}
 <h3 id="received">Received Signal at 24 GHz</h3>
 <p class="copy">With a 5 kHz span and 10 Hz resolution bandwidth, the receiver showed a single peak at 24.000 GHz. The marker read &minus;72.43 dBm with a noise floor near &minus;120 dBm.</p>
@@ -464,7 +467,7 @@ BODIES["testing"] = lambda fig, table, todo, MET, OPEN: f"""
 ], num=(1,))}
 {TEX[1]}
 {TEX[2]}
-<p class="copy">The General Dynamics engineers estimated about 10 dBi from the same setup, so the realized gain is reported as about 8&ndash;10 dBi. Cable losses and distance were taken from the test setup and not measured separately; an error of 1 dB in either changes the gain estimate by 1 dB.</p>
+<p class="copy">The General Dynamics engineers estimated about 10 dBi from the same setup, so the realized gain is reported as about 8&ndash;10 dBi. Cable losses and distance were taken from the test setup and not measured separately; an error of 1 dB in either changes the gain estimate by 1 dB. The upper end of the estimate reaches 10 dBi, so R-10 may also be met, but confirming it needs a calibrated measurement.</p>
 </div></section>
 
 <section class="band" id="band"><div class="in">
@@ -499,11 +502,11 @@ BODIES["manufacturing"] = lambda fig, table, todo, MET, OPEN: f"""
 
 <section class="band" id="pcb"><div class="in">
 <h2>PCB Fabrication</h2>
-<p class="copy">PCBWay fabricated 20 boards on RO4350B and sponsored 50% of the order. The boards were received on November 16, 2026.</p>
+<p class="copy">PCBWay fabricated 20 boards on RO4350B and sponsored $160 of the order. The boards were received on November 16, 2026.</p>
 {table(["Date", "Vendor", "Outcome"], [
     ["May 2026", "Sierra Circuits", "Material out of stock"],
     ["Oct 2026", "Advanced PCB", "$650 budget for 10 boards"],
-    ("pick", ["Oct 2026", "PCBWay", "20 boards, $320 after 50% sponsorship"]),
+    ("pick", ["Oct 2026", "PCBWay", "20 boards, $320 after a $160 sponsorship"]),
 ])}
 <div class="eqh">{fig("board-bare.jpg", "Fabricated board as received.")}{fig("board-closeup.jpg", "Fabricated board with the 2.92 mm connector.")}</div>
 </div></section>
@@ -549,7 +552,7 @@ BODIES["manufacturing"] = lambda fig, table, todo, MET, OPEN: f"""
 <section class="band" id="cost"><div class="in">
 <h2>Cost</h2>
 {table(["Item", "Qty", "Cost"], [
-    ["Antenna PCBs, RO4350B (PCBWay)", "20", "$320 (after 50% sponsorship)"],
+    ["Antenna PCBs, RO4350B (PCBWay)", "20", "$320 (after $160 sponsorship)"],
     ["2.92 mm edge-launch connector", "1", "$61"],
     ["2.92 mm male&ndash;male cable, 500 mm", "1", "$179"],
     ["M2 heat-set inserts and screws", "1 pack each", "$18"],
